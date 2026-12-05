@@ -5,20 +5,20 @@
 class Cairano < Formula
   desc "Cloud cost scanner: credentials, names, tags and real ids never leave your machine"
   homepage "https://cairano.com"
-  version "0.1.7"
+  version "0.1.8"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/cairanohq/cairano-dist/releases/download/v0.1.7/cairano_0.1.7_darwin_amd64.tar.gz"
-      sha256 "2aba8a8317fa82cb4af508debddf5811207fd0be80cc1e5d3814c2aa77fdd50c"
+      url "https://github.com/cairanohq/cairano-dist/releases/download/v0.1.8/cairano_0.1.8_darwin_amd64.tar.gz"
+      sha256 "3d4f2b11ed141d68c1a864c1d91f15283d456845838ba9632a407e5464c72781"
 
       define_method(:install) do
         bin.install "cairano"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/cairanohq/cairano-dist/releases/download/v0.1.7/cairano_0.1.7_darwin_arm64.tar.gz"
-      sha256 "2de81b4932f055cda410da2e05346e274f8b641afc801be7bf090f795f5b2ec0"
+      url "https://github.com/cairanohq/cairano-dist/releases/download/v0.1.8/cairano_0.1.8_darwin_arm64.tar.gz"
+      sha256 "18f0e86974e3f66a2bf03c73cdff7ac88d88a80efbaaebce1b21affe5d0910af"
 
       define_method(:install) do
         bin.install "cairano"
@@ -28,15 +28,15 @@ class Cairano < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cairanohq/cairano-dist/releases/download/v0.1.7/cairano_0.1.7_linux_amd64.tar.gz"
-      sha256 "16bc3d64a1dd27bbf37d5d19343509e23392637548afed0b2fda330fdd83b794"
+      url "https://github.com/cairanohq/cairano-dist/releases/download/v0.1.8/cairano_0.1.8_linux_amd64.tar.gz"
+      sha256 "a97d37c3f5a43980a61fbe79ac7f896b037a4d12593ad70a483f0ed94f3bf004"
       define_method(:install) do
         bin.install "cairano"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cairanohq/cairano-dist/releases/download/v0.1.7/cairano_0.1.7_linux_arm64.tar.gz"
-      sha256 "0d84d69eab723c8e873c2e7dc5dc2adc92056436023e47602b02be7a39ba3214"
+      url "https://github.com/cairanohq/cairano-dist/releases/download/v0.1.8/cairano_0.1.8_linux_arm64.tar.gz"
+      sha256 "3a62ea0e8a1e4b27560cef0f8cecfa00e8b4bcacbbe026269929b52efcb882ba"
       define_method(:install) do
         bin.install "cairano"
       end
